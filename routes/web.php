@@ -7,4 +7,4 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::resource('curriculos', CurriculoController::class)->only(['create', 'store']);
+Route::resource('curriculos', CurriculoController::class)->only(['index', 'store']);

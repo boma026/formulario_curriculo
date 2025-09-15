@@ -17,11 +17,12 @@ return new class extends Migration
             $table->string('email');
             $table->string('telefone');
             $table->string('cargo_desejado');
-            $table->string('escolaridade'); // campo select
+            $table->string('escolaridade');
             $table->text('observacoes')->nullable();
-            $table->string('arquivo'); // nome do arquivo salvo
+            $table->string('arquivo');
             $table->string('ip');
             $table->timestamp('data_envio')->useCurrent();
+            $table->timestamps();
         });
     }
 
