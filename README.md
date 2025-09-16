@@ -99,3 +99,7 @@ tests/
 ├── Unit/
 │   └── ExampleTest.php
 ```
+
+# Observações
+- Para mandar e-mail é so descomentar a linha 34 de CurriculosController
+- A página de curriculo está na rota /curriculos
