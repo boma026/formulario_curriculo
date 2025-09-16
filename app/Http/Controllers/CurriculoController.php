@@ -31,7 +31,7 @@ class CurriculoController extends Controller
             'data_envio' => now(),
         ]);
         
-        Mail::to($request->email)->send(new CurriculoEnviadoMail($curriculo));
+        //Mail::to($request->email)->send(new CurriculoEnviadoMail($curriculo));
 
         return redirect()->route('curriculos.index')
             ->with('success', 'Currículo enviado com sucesso!');
